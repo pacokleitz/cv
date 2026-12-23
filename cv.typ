@@ -39,6 +39,7 @@ Tech Stack → Kubernetes, GCP, Azure, Terraform, Ansible, GitLab CI/CD, Python,
 *Site Reliability Engineer* #h(1fr) 09/2023 -- 04/2025 \
 #link("https://www.deepip.ai")[\@DeepIP] #h(1fr) Remote / Paris, France \
 Tech Stack → Kubernetes, Azure, Terraform, Ansible, GitLab CI/CD, Python, Datadog
+- Scaled cloud infrastructure and new services from proof of concept to Series A.
 - Managed Azure OpenAI model deployments and infrastructure automation using Terraform.
 
 *Site Reliability Engineer* #h(1fr) 09/2022 -- 09/2023 \
