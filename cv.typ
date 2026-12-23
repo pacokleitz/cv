@@ -43,7 +43,7 @@ Tech Stack → Kubernetes, Azure, Terraform, Ansible, GitLab CI/CD, Python, Data
 - Managed Azure OpenAI model deployments and infrastructure automation using Terraform.
 
 *Site Reliability Engineer* #h(1fr) 09/2022 -- 09/2023 \
-#link("https://troops.fr")[\@Troops] #h(1fr) Remote / Lyon, France \
+#link("https://www.linkedin.com/company/troops.fr")[\@Troops] #h(1fr) Remote / Lyon, France \
 Tech Stack → Kubernetes, AWS, Terraform, Ansible, CircleCI, NodeJS, Datadog
 - Led Kubernetes cluster components upgrades and maintained AWS cloud infrastructure through infrastructure-as-code.
 - Expanded observability and monitoring coverage by deploying Datadog synthetic monitoring across critical services.
