@@ -32,28 +32,32 @@ Site Reliability Engineer specializing in Kubernetes and multi-cloud infrastruct
 *Site Reliability Engineer* #h(1fr) 09/2023 -- Present \
 #link("https://kili-technology.com")[\@Kili Technology] #h(1fr) Remote / Paris, France \
 Tech Stack → Kubernetes, GCP, Azure, Terraform, Ansible, GitLab CI/CD, Python, NodeJS, Datadog
-- Cut GCP and Azure cloud costs by 50% through resource optimization and automated scaling strategies.
-- Partnered with enterprise customers to design and deploy private on-premise installations of Kili's data labeling platform, adapting infrastructure for strict security requirements including air-gapped environments.
+- Work on the Kubernetes platform behind the SaaS, a platform for AI training and evaluation data.
+- Partner with about a dozen enterprise customers to design, deploy, and upgrade twice a year their on-premise installations on Kubernetes, including in air-gapped environments.
+- Cut GCP and Azure cloud costs by 50% through automated scaling during off-hours and spot instances.
+- Set up ephemeral development environments.
 - Owned vulnerability management across all services, supporting successful ISO 27001 and SOC 2 compliance audits.
 
 *Site Reliability Engineer* #h(1fr) 09/2023 -- 04/2025 \
 #link("https://www.deepip.ai")[\@DeepIP] #h(1fr) Remote / Paris, France \
 Tech Stack → Kubernetes, Azure, Terraform, Ansible, GitLab CI/CD, Python, Datadog
-- Scaled cloud infrastructure and new services from proof of concept to Series A.
-- Managed Azure OpenAI model deployments and infrastructure automation using Terraform.
+- Set up and scaled the Kubernetes infrastructure from proof of concept to Series A, as DeepIP grew from a project at Kili Technology into its own company.
+- Rolled out new Azure OpenAI model versions across environments with Terraform.
+- Monitored configuration drift between environments and expiring resources, such as tokens, to prevent outages.
 
 *Site Reliability Engineer* #h(1fr) 09/2022 -- 09/2023 \
 #link("https://www.linkedin.com/company/troops.fr")[\@Troops] #h(1fr) Remote / Lyon, France \
 Tech Stack → Kubernetes, AWS, Terraform, Ansible, CircleCI, NodeJS, Datadog
-- Led Kubernetes cluster components upgrades and maintained AWS cloud infrastructure through infrastructure-as-code.
+- Designed and tested the disaster recovery plan for all cloud resources and third-party services.
+- Led upgrades of Kubernetes clusters and their components, and maintained the AWS infrastructure as code.
 - Expanded observability and monitoring coverage by deploying Datadog synthetic monitoring across critical services.
 - Strengthened Kubernetes security with Kyverno policy enforcement and automated vulnerability scanning.
 
 *Machine Learning Engineer* #h(1fr) 09/2021 -- 09/2022 \
 #link("https://www.ircad.fr/research-and-development/")[\@IRCAD] #h(1fr) Strasbourg, France \
 Tech Stack → On-Premise VMs, Python, SLURM, GitLab CI/CD, Ansible
-- Led development of a web platform for evaluating ML model performance in medical computer vision applications.
-- Trained, benchmarked, and compared computer vision models (YOLO, DETR, UNET) for surgical instrument detection.
+- Led development and deployment of a web platform for evaluating ML model performance in medical computer vision applications.
+- Trained, benchmarked, and compared computer vision models (YOLO, DETR, UNET) for surgical instrument detection, and researched semi-synthetic data generation.
 - Designed and deployed a GPU-enabled Python inference service unifying multiple model formats (ONNX, TorchScript).
 
 == Education
