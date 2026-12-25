@@ -24,7 +24,7 @@
 #link("https://github.com/pacokleitz")[github.com/pacokleitz] |
 #link("https://linkedin.com/in/pacokleitz")[linkedin.com/in/pacokleitz]
 
-Site Reliability Engineer with 4+ years on Kubernetes, in the cloud and on-premise, mostly for AI companies. I started in machine learning and want to work more on AI infrastructure.
+Site Reliability Engineer with 4+ years on Kubernetes, in the cloud and on-premise, mostly for AI companies. I started in machine learning and am now moving further into AI infrastructure.
 
 == Work Experience
 #chiline()
