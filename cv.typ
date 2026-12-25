@@ -32,16 +32,16 @@ Site Reliability Engineer specializing in Kubernetes and multi-cloud infrastruct
 *Site Reliability Engineer* #h(1fr) 09/2023 -- Present \
 #link("https://kili-technology.com")[\@Kili Technology] #h(1fr) Remote / Paris, France \
 Tech Stack → Kubernetes, GCP, Azure, Terraform, Ansible, GitLab CI/CD, Python, NodeJS, Datadog
-- Work on the Kubernetes platform behind the SaaS, a platform for AI training and evaluation data.
-- Partner with about a dozen enterprise customers to design, deploy, and upgrade twice a year their on-premise installations on Kubernetes, including in air-gapped environments.
-- Cut GCP and Azure cloud costs by 50% through automated scaling during off-hours and spot instances.
+- Work on the Kubernetes platform behind the SaaS for AI training and evaluation data.
+- Deploy and upgrade on-premise installations for about a dozen enterprise customers, including air-gapped sites.
+- Cut GCP and Azure costs by 50% with off-hours scaling and spot instances.
 - Set up ephemeral development environments.
 - Owned vulnerability management across all services, supporting successful ISO 27001 and SOC 2 compliance audits.
 
 *Site Reliability Engineer* #h(1fr) 09/2023 -- 04/2025 \
 #link("https://www.deepip.ai")[\@DeepIP] #h(1fr) Remote / Paris, France \
 Tech Stack → Kubernetes, Azure, Terraform, Ansible, GitLab CI/CD, Python, Datadog
-- Set up and scaled the Kubernetes infrastructure from proof of concept to Series A, as DeepIP grew from a project at Kili Technology into its own company.
+- Set up and scaled the Kubernetes infrastructure as DeepIP grew from a project at Kili to a Series A company.
 - Rolled out new Azure OpenAI model versions across environments with Terraform.
 - Monitored configuration drift between environments and expiring resources, such as tokens, to prevent outages.
 
@@ -56,18 +56,16 @@ Tech Stack → Kubernetes, AWS, Terraform, Ansible, CircleCI, NodeJS, Datadog
 *Machine Learning Engineer* #h(1fr) 09/2021 -- 09/2022 \
 #link("https://www.ircad.fr/research-and-development/")[\@IRCAD] #h(1fr) Strasbourg, France \
 Tech Stack → On-Premise VMs, Python, SLURM, GitLab CI/CD, Ansible
-- Led development and deployment of a web platform for evaluating ML model performance in medical computer vision applications.
-- Trained, benchmarked, and compared computer vision models (YOLO, DETR, UNET) for surgical instrument detection, and researched semi-synthetic data generation.
+- Led development and deployment of a web platform for evaluating medical computer vision models.
+- Trained and compared vision models (YOLO, DETR, UNET) on surgical videos, and researched semi-synthetic data.
 - Designed and deployed a GPU-enabled Python inference service unifying multiple model formats (ONNX, TorchScript).
 
 == Education
 #chiline()
 
 *University of Strasbourg* #h(1fr) \
-Master of Software Science and Engineering #h(1fr) \
-
-*University of Strasbourg* #h(1fr) \
-Bachelor of Computer Science #h(1fr) \
+Master of Software Science and Engineering \
+Bachelor of Computer Science
 
 == Skills
 #chiline()
