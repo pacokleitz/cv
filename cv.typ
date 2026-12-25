@@ -44,7 +44,7 @@ Tech Stack → Kubernetes, GCP, Azure, Terraform, Ansible, GitLab CI/CD, Python,
 Tech Stack → Kubernetes, Azure, Terraform, Ansible, GitLab CI/CD, Python, Datadog
 - Set up and scaled Kubernetes for an AI assistant for patent professionals, from proof of concept to Series A.
 - Rolled out new Azure OpenAI model versions across environments with Terraform.
-- Monitored configuration drift between environments and expiring resources, such as tokens, to prevent outages.
+- Automated the monitoring of configuration drift and expiring tokens to prevent outages.
 
 *Site Reliability Engineer* #h(1fr) 09/2022 -- 09/2023 \
 #link("https://www.linkedin.com/company/troops.fr")[\@Troops] #h(1fr) Remote / Lyon, France \
