@@ -24,7 +24,7 @@
 #link("https://kpaco.dev")[kpaco.dev] |
 #link("https://linkedin.com/in/pacokleitz")[linkedin.com/in/pacokleitz]
 
-Site Reliability Engineer with 4+ years on Kubernetes, including AI platforms and GPU workloads, in the cloud and on site. Former machine learning engineer who built a GPU inference service.
+Site Reliability Engineer with 4+ years on Kubernetes, in the cloud and on-premise, mostly for AI companies. I started in machine learning and want to work more on AI infrastructure.
 
 == Work Experience
 #chiline()
