@@ -24,7 +24,7 @@
 #link("https://kpaco.dev")[kpaco.dev] |
 #link("https://linkedin.com/in/pacokleitz")[linkedin.com/in/pacokleitz]
 
-Site Reliability Engineer with 4+ years on Kubernetes, including platforms for AI companies, in the cloud and on-premise. Former machine learning engineer who built a GPU inference service.
+Site Reliability Engineer with 4+ years on Kubernetes, including AI platforms and GPU workloads, in the cloud and on site. Former machine learning engineer who built a GPU inference service.
 
 == Work Experience
 #chiline()
@@ -34,7 +34,8 @@ Site Reliability Engineer with 4+ years on Kubernetes, including platforms for A
 Tech Stack → Kubernetes, GCP, Azure, Terraform, Ansible, GitLab CI/CD, Python, Node.js, Datadog
 - Work on the Kubernetes platform for AI training and evaluation data, run as SaaS and on-premise.
 - Deploy and upgrade it on-premise for about a dozen enterprise clients, including air-gapped sites.
-- Cut GCP and Azure costs by 50% with off-hours scaling and spot instances.
+- Deploy an automated segmentation service on GPU nodes in Kubernetes, in the SaaS and on-premise.
+- Halved the entire GCP and Azure bill with spot instances and off-hours scaling, from VMs to managed databases.
 - Set up ephemeral development environments.
 - Managed vulnerabilities across all services for the ISO 27001 and SOC 2 audits.
 
@@ -56,7 +57,7 @@ Tech Stack → Kubernetes, AWS, Terraform, Ansible, CircleCI, Node.js, Datadog
 *Machine Learning Engineer* #h(1fr) 09/2021 -- 09/2022 \
 #link("https://www.ircad.fr/research-and-development/")[\@IRCAD] #h(1fr) Strasbourg, France \
 Tech Stack → On-Premise VMs, Python, SLURM, GitLab CI/CD, Ansible
-- Designed and deployed a GPU inference service in Python for ONNX and TorchScript models.
+- Built a GPU inference service in Python (ONNX, TorchScript), used by a video platform for surgery courses.
 - Led development and deployment of a web platform for evaluating medical computer vision models.
 - Trained and compared vision models (YOLO, DETR, U-Net) on surgical videos, and researched semi-synthetic data.
 
@@ -64,8 +65,7 @@ Tech Stack → On-Premise VMs, Python, SLURM, GitLab CI/CD, Ansible
 #chiline()
 
 *University of Strasbourg* #h(1fr) \
-Master of Software Science and Engineering \
-Bachelor of Computer Science
+Master of Software Science and Engineering, Bachelor of Computer Science
 
 #link("https://www.credly.com/badges/f63dc989-0b2d-4a0f-9d08-96ebdcd5a316")[*Certified Kubernetes Administrator (CKA)*]
 
@@ -74,7 +74,7 @@ Bachelor of Computer Science
 
 *Infrastructure:* Kubernetes, GCP, Terraform, Docker, AWS, Azure, Ansible, Datadog, CI/CD, ArgoCD, Postgres, Linux \
 *Programming:* Go, Python, Rust, TypeScript, Bash, C, SQL \
-*AI / ML:* GPU inference, ONNX, TorchScript, Azure OpenAI, SLURM, Computer Vision
+*AI / ML:* GPU inference on Kubernetes, ONNX, TorchScript, Azure OpenAI, SLURM, Computer Vision
 
 == Project
 #chiline()
