@@ -24,64 +24,64 @@
 #link("https://kpaco.dev")[kpaco.dev] |
 #link("https://linkedin.com/in/pacokleitz")[linkedin.com/in/pacokleitz]
 
-Site Reliability Engineer specializing in Kubernetes and multi-cloud infrastructure. 4+ years optimizing cloud costs, security, reliability, and deployment operations for fast-growing startups.
+Site Reliability Engineer with 4+ years on Kubernetes, including platforms for AI companies, in the cloud and on-premise. Former machine learning engineer who built a GPU inference service.
 
 == Work Experience
 #chiline()
 
 *Site Reliability Engineer* #h(1fr) 09/2023 -- Present \
 #link("https://kili-technology.com")[\@Kili Technology] #h(1fr) Remote / Paris, France \
-Tech Stack → Kubernetes, GCP, Azure, Terraform, Ansible, GitLab CI/CD, Python, NodeJS, Datadog
-- Work on the Kubernetes platform behind the SaaS for AI training and evaluation data.
-- Deploy and upgrade on-premise installations for about a dozen enterprise customers, including air-gapped sites.
+Tech Stack → Kubernetes, GCP, Azure, Terraform, Ansible, GitLab CI/CD, Python, Node.js, Datadog
+- Work on the Kubernetes platform for AI training and evaluation data, run as SaaS and on-premise.
+- Deploy and upgrade it on-premise for about a dozen enterprise clients, including air-gapped sites.
 - Cut GCP and Azure costs by 50% with off-hours scaling and spot instances.
 - Set up ephemeral development environments.
-- Owned vulnerability management across all services, supporting successful ISO 27001 and SOC 2 compliance audits.
+- Managed vulnerabilities across all services for the ISO 27001 and SOC 2 audits.
 
 *Site Reliability Engineer* #h(1fr) 09/2023 -- 04/2025 \
-#link("https://www.deepip.ai")[\@DeepIP] #h(1fr) Remote / Paris, France \
+#link("https://www.deepip.ai")[\@DeepIP] (spun out of Kili Technology) #h(1fr) Remote / Paris, France \
 Tech Stack → Kubernetes, Azure, Terraform, Ansible, GitLab CI/CD, Python, Datadog
-- Set up and scaled the Kubernetes infrastructure as DeepIP grew from a project at Kili to a Series A company.
+- Set up and scaled Kubernetes for an AI assistant for patent professionals, from proof of concept to Series A.
 - Rolled out new Azure OpenAI model versions across environments with Terraform.
 - Monitored configuration drift between environments and expiring resources, such as tokens, to prevent outages.
 
 *Site Reliability Engineer* #h(1fr) 09/2022 -- 09/2023 \
 #link("https://www.linkedin.com/company/troops.fr")[\@Troops] #h(1fr) Remote / Lyon, France \
-Tech Stack → Kubernetes, AWS, Terraform, Ansible, CircleCI, NodeJS, Datadog
+Tech Stack → Kubernetes, AWS, Terraform, Ansible, CircleCI, Node.js, Datadog
 - Designed and tested the disaster recovery plan for all cloud resources and third-party services.
 - Led upgrades of Kubernetes clusters and their components, and maintained the AWS infrastructure as code.
-- Expanded observability and monitoring coverage by deploying Datadog synthetic monitoring across critical services.
+- Deployed Datadog synthetic monitoring across critical services.
 - Strengthened Kubernetes security with Kyverno policy enforcement and automated vulnerability scanning.
 
 *Machine Learning Engineer* #h(1fr) 09/2021 -- 09/2022 \
 #link("https://www.ircad.fr/research-and-development/")[\@IRCAD] #h(1fr) Strasbourg, France \
 Tech Stack → On-Premise VMs, Python, SLURM, GitLab CI/CD, Ansible
+- Designed and deployed a GPU inference service in Python for ONNX and TorchScript models.
 - Led development and deployment of a web platform for evaluating medical computer vision models.
-- Trained and compared vision models (YOLO, DETR, UNET) on surgical videos, and researched semi-synthetic data.
-- Designed and deployed a GPU-enabled Python inference service unifying multiple model formats (ONNX, TorchScript).
+- Trained and compared vision models (YOLO, DETR, U-Net) on surgical videos, and researched semi-synthetic data.
 
-== Education
+== Education and Certification
 #chiline()
 
 *University of Strasbourg* #h(1fr) \
 Master of Software Science and Engineering \
 Bachelor of Computer Science
 
+#link("https://www.credly.com/badges/f63dc989-0b2d-4a0f-9d08-96ebdcd5a316")[*Certified Kubernetes Administrator (CKA)*]
+
 == Skills
 #chiline()
 
-*DevOps:* Kubernetes, GCP, Terraform, Docker, AWS, Azure, Ansible, Datadog, CI/CD, ArgoCD, Nginx, Postgres, Git, Linux \
+*Infrastructure:* Kubernetes, GCP, Terraform, Docker, AWS, Azure, Ansible, Datadog, CI/CD, ArgoCD, Postgres, Linux \
 *Programming:* Go, Python, Rust, TypeScript, Bash, C, SQL \
-*Areas:* Distributed Systems, Back-End Development, Machine Learning, AI, Blockchain
+*AI / ML:* GPU inference, ONNX, TorchScript, Azure OpenAI, SLURM, Computer Vision
 
-== Certifications
+== Project
 #chiline()
 
-- #link("https://www.credly.com/badges/f63dc989-0b2d-4a0f-9d08-96ebdcd5a316")[Certified Kubernetes Administrator (CKA)]
+#link("https://github.com/pacokleitz/invulnerable")[Invulnerable]: a Kubernetes-native platform that scans container images and tracks each CVE from discovery to fix (Go).
 
 == Languages
 #chiline()
 
-- French: Native proficiency
-- English: Fluent (Professionally)
-- German: Proficient (Bilingual school education)
+French (native), English (fluent), German (proficient)
