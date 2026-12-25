@@ -51,8 +51,8 @@ Tech Stack → Kubernetes, Azure, Terraform, Ansible, GitLab CI/CD, Python, Data
 Tech Stack → Kubernetes, AWS, Terraform, Ansible, CircleCI, Node.js, Datadog
 - Designed and tested the disaster recovery plan for all cloud resources and third-party services.
 - Led upgrades of Kubernetes clusters and their components, and maintained the AWS infrastructure as code.
-- Deployed Datadog synthetic monitoring across critical services.
 - Strengthened Kubernetes security with Kyverno policy enforcement and automated vulnerability scanning.
+- Expanded Datadog monitoring across critical services.
 
 *Machine Learning Engineer* #h(1fr) 09/2021 -- 09/2022 \
 #link("https://www.ircad.fr/research-and-development/")[\@IRCAD] #h(1fr) Strasbourg, France \
