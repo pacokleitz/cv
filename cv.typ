@@ -74,7 +74,7 @@ Master of Software Science and Engineering, Bachelor of Computer Science
 
 *Infrastructure:* Kubernetes, GCP, Terraform, Docker, AWS, Azure, Ansible, Datadog, CI/CD, ArgoCD, Postgres, Linux \
 *Programming:* Go, Python, Rust, TypeScript, Bash, C, SQL \
-*AI / ML:* GPU inference on Kubernetes, ONNX, TorchScript, Azure OpenAI, SLURM, Computer Vision
+*AI / ML:* GPU inference on Kubernetes, ONNX, TorchScript, Azure OpenAI, SLURM, Computer Vision, Claude Code
 
 == Project
 #chiline()
