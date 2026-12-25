@@ -20,8 +20,8 @@
 = Paco Kleitz
 
 #link("mailto:ktzpaco@gmail.com")[ktzpaco\@gmail.com] |
-#link("https://github.com/pacokleitz")[github.com/pacokleitz] | 
 #link("https://kpaco.dev")[kpaco.dev] |
+#link("https://github.com/pacokleitz")[github.com/pacokleitz] |
 #link("https://linkedin.com/in/pacokleitz")[linkedin.com/in/pacokleitz]
 
 Site Reliability Engineer with 4+ years on Kubernetes, in the cloud and on-premise, mostly for AI companies. I started in machine learning and want to work more on AI infrastructure.
