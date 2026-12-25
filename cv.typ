@@ -35,7 +35,7 @@ Tech Stack → Kubernetes, GCP, Azure, Terraform, Ansible, GitLab CI/CD, Python,
 - Work on the Kubernetes platform for AI training and evaluation data, run as SaaS and on-premise.
 - Deploy and upgrade it on-premise for about a dozen enterprise clients, including air-gapped sites.
 - Deploy an automated segmentation service on GPU nodes in Kubernetes, in the SaaS and on-premise.
-- Halved the entire GCP and Azure bill with spot instances and off-hours scaling, from VMs to managed databases.
+- Halved the entire GCP and Azure bill with spot instances and off-hours scaling of VMs and managed databases.
 - Set up ephemeral development environments.
 - Managed vulnerabilities across all services for the ISO 27001 and SOC 2 audits.
 
@@ -56,7 +56,7 @@ Tech Stack → Kubernetes, AWS, Terraform, Ansible, CircleCI, Node.js, Datadog
 
 *Machine Learning Engineer* #h(1fr) 09/2021 -- 09/2022 \
 #link("https://www.ircad.fr/research-and-development/")[\@IRCAD] #h(1fr) Strasbourg, France \
-Tech Stack → On-Premise VMs, Python, SLURM, GitLab CI/CD, Ansible
+Tech Stack → On-Premise VMs, Python, Slurm, GitLab CI/CD, Ansible
 - Built a GPU inference service in Python (ONNX, TorchScript), used by a video platform for surgery courses.
 - Led development and deployment of a web platform for evaluating medical computer vision models.
 - Trained and compared vision models (YOLO, DETR, U-Net) on surgical videos, and researched semi-synthetic data.
@@ -72,9 +72,9 @@ Master of Software Science and Engineering, Bachelor of Computer Science
 == Skills
 #chiline()
 
-*Infrastructure:* Kubernetes, GCP, Terraform, Docker, AWS, Azure, Ansible, Datadog, CI/CD, ArgoCD, Postgres, Linux \
-*Programming:* Go, Python, Rust, TypeScript, Bash, C, SQL \
-*AI / ML:* GPU inference on Kubernetes, ONNX, TorchScript, Azure OpenAI, SLURM, Computer Vision, Claude Code
+*Infrastructure:* Kubernetes, GCP, Terraform, Docker, AWS, Azure, Ansible, Datadog, CI/CD, Argo CD, Postgres, Linux \
+*Programming:* Go, Python, Rust, TypeScript, Bash, C, SQL, Claude Code \
+*AI / ML:* GPU inference on Kubernetes, ONNX, TorchScript, Azure OpenAI, Slurm, Computer Vision
 
 == Project
 #chiline()
