@@ -64,22 +64,20 @@ Tech Stack → On-Premise VMs, Python, Slurm, GitLab CI/CD, Ansible
 == Education and Certification
 #chiline()
 
-*University of Strasbourg* #h(1fr) \
-Master of Software Science and Engineering, Bachelor of Computer Science
+*Master of Software Science and Engineering* #h(1fr) University of Strasbourg, France \
+Distributed systems, large-scale data processing, compilers, formal methods, cybersecurity, blockchain consensus
 
-#link("https://www.credly.com/badges/f63dc989-0b2d-4a0f-9d08-96ebdcd5a316")[*Certified Kubernetes Administrator (CKA)*]
+*Bachelor of Computer Science* #h(1fr) University of Strasbourg, France \
+Algorithms and data structures, networks, cryptography, parallel programming, artificial intelligence, linear algebra
+
+#link("https://www.credly.com/badges/f63dc989-0b2d-4a0f-9d08-96ebdcd5a316")[*Certified Kubernetes Administrator (CKA)*] #h(1fr) Cloud Native Computing Foundation
 
 == Skills
 #chiline()
 
 *Infrastructure:* Kubernetes, GCP, Terraform, Docker, AWS, Azure, Ansible, Datadog, CI/CD, Argo CD, Postgres, Linux \
-*Programming:* Go, Python, Rust, TypeScript, Bash, C, SQL, Claude Code \
+*Programming:* Go, Python, Rust, Bash, C, SQL, Claude Code \
 *AI / ML:* GPU inference on Kubernetes, ONNX, TorchScript, Azure OpenAI, Slurm, Computer Vision
-
-== Project
-#chiline()
-
-#link("https://github.com/pacokleitz/invulnerable")[Invulnerable]: a Kubernetes-native platform that scans container images and tracks each CVE from discovery to fix (Go).
 
 == Languages
 #chiline()
